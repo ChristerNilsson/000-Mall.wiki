@@ -25,7 +25,7 @@ Se hur jag har gjort med Links, t ex.
 Använd gärna Issues!
 
 Katalogstruktur:
-CD_förnamn
+* CD_förnamn
   * Mall
     * coffee
     * js
