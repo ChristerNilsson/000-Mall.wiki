@@ -23,3 +23,8 @@ Låt startlänken för ditt personliga repo gå till en wikisida med länkar til
 Se hur jag har gjort med Links, t ex.
 
 Använd gärna Issues!
+
+Katalogstruktur:
+CD_<namn>
+  * Mall
+  * Shortcut
