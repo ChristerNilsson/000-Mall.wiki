@@ -29,10 +29,13 @@ CD_<namn>
   * Mall
     * coffee
     * js
+    * index.html
   * ColorPair
     * coffee
     * js
+    * index.html
   * Shortcut
     * coffee
     * js
+    * index.html
   * ...
