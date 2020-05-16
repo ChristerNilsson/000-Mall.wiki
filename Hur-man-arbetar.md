@@ -27,7 +27,11 @@ Katalogstruktur:
 * CD_förnamn
   * Mall
     * coffee
+      * nilsson.coffee
+      * sketch.coffee
     * js
+      * nilsson.js
+      * sketch.js
     * index.html
   * ColorPair
     * coffee
