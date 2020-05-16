@@ -2,6 +2,13 @@ Initialt:
 * Installera Visual Code
 * Extension Live Share
 
+Behövs ej:
+* Github
+* nodejs
+* coffeescript
+* Run on Save
+* Dessa är installerade på min maskin.
+
 Nytt projekt:
 * Kopiera ett tidigare projekt
 * Rensa
