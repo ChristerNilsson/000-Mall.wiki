@@ -27,4 +27,12 @@ Använd gärna Issues!
 Katalogstruktur:
 CD_<namn>
   * Mall
+    * coffee
+    * js
+  * ColorPair
+    * coffee
+    * js
   * Shortcut
+    * coffee
+    * js
+  * ...
