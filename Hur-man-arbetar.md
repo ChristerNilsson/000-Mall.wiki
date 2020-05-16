@@ -10,8 +10,8 @@ Behövs ej:
 * Dessa är installerade på min maskin.
 
 Nytt projekt:
-* Kopiera ett tidigare projekt
-* Rensa
+* Kopiera Mall eller
+* Kopiera ett tidigare projekt 
 
 Varje gång:
 * Programmera
